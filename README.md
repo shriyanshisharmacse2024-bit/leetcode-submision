@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0073-set-matrix-zeroes) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/shriyanshisharmacse2024-bit/leetcode-submision/tree/master/0202-happy-number) |
